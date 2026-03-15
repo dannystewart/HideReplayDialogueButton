@@ -1,0 +1,18 @@
+## Title: Hide Replay Dialogue Button
+## Author: Danny Stewart
+## Version: 1.0.0
+## APIVersion: 101049
+## AddOnVersion: 100
+## SavedVariables: HideReplayDialogueButton_SavedVariables
+##
+## Description:
+## Hides the Replay Dialogue button that appears under NPC dialogue/interact windows.
+##
+## Notes:
+## - Designed to be resilient across ZOS UI changes by scanning the interact window control tree.
+## - If you want debug logging in chat, use /hrdbdebug.
+## - This addon does not depend on any libraries.
+## - This addon hides the control and also collapses its size to avoid leaving an empty gap.
+##
+
+HideReplayDialogueButton.lua
